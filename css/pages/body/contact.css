@@ -1,0 +1,61 @@
+.contact {
+    width: 1440px;
+    height: 314px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--hiden-cove);
+}
+.contact__container {
+    width: 1168px;
+    height: 114px;
+    box-sizing: border-box;
+}
+.contact__content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.contact__text {
+    width: 576px;
+    height: 114px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contact__title {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--wenge);
+    letter-spacing: 2px;
+    line-height: 2.0;
+    width: 124px;
+    height: 20px;
+}
+.contact__description {
+    font-size: 40px;
+    color: var(--graphite-black);
+    font-weight: 400;
+    margin: 0;
+    width: 569px;
+    height: 84px;
+}
+.contact__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 145px;
+    height: 46px;
+    font-size: 16px;
+    color: var(--graphite-black);
+}
+.contact__link:hover {
+    background-color: var(--graphite-black);
+    color: white;
+    border-radius: 14px;
+    transition: 1s;
+}

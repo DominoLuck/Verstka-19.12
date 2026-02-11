@@ -1,0 +1,50 @@
+.about {
+    padding: 100px 0;
+}
+.about__container {
+    padding: 0 15px;
+}
+.about__columns {
+    display: flex;
+    gap: 132px;
+    flex-shrink: 0;
+}
+.about__left {
+    flex: 0 0 30%;
+    text-align: right;
+}
+.about__right {
+    flex: 0 0 65%;
+}
+.about__title {
+    font-size: 36px;
+    color: var(--graphite-black);
+    margin: 0;
+}
+.about__text {
+    font-size: 18px;
+    color: var(--wenge);
+    line-height: 1.6;
+}
+.about__text p {
+    margin-bottom: 20px;
+}
+.about__founder {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.about__founder img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.about__founder-name {
+    font-size: 20px;
+    color: var(--graphite-black);
+    margin-bottom: 5px;
+}
+.about__founder-position {
+    color: var(--wenge);
+}

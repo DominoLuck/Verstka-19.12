@@ -1,0 +1,48 @@
+.ladder {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+}
+.ladder__image {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.ladder__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.ladder__container {
+    position: absolute;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    z-index: 1;
+}
+.ladder__content {
+    max-width: 600px;
+    margin-right: 60px;
+    color: var(--white);
+}
+.ladder__title {
+    font-size: 16px;
+    color: var(--gray-brown);
+    line-height: 2;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+.ladder__description {
+    font-size: 16px;
+    color: var(--wenge);
+    line-height: 2.4;
+    max-width: 285px;
+}

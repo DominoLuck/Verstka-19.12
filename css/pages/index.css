@@ -1,0 +1,15 @@
+@import url("./header/header.css");
+@import url("./common.css");
+
+@import url("./body/hero.css");
+@import url("./body/about.css");
+@import url("./body/house.css");
+@import url("./body/process.css");
+@import url("./body/ladder1.css");
+@import url("./body/clients.css");
+@import url("./body/staircase.css");
+@import url("./body/project.css");
+@import url("./body/team.css");
+@import url("./body/contact.css");
+
+@import url("./footer/footer.css");
